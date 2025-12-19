@@ -15,6 +15,6 @@ namespace MathLib
         Complex summa(const Complex& y) const;
         Complex vichetanie(const Complex& y) const;
         void print() const;
+        ComplexNumber getValue() const;
     };
-
 }
